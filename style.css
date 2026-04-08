@@ -1,0 +1,99 @@
+/* Poori website ka look and feel */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background: #f4f4f9; /* Halka grey/white color jo aankhon ko sukoon de */
+    color: #333;
+}
+
+/* Nav Bar jo har page par rahega */
+nav {
+    background: #2c3e50; /* Dark professional blue */
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #3498db; /* Blue color jab mouse upar jaye */
+}
+
+/* Har page ka main content area */
+.container {
+    padding: 20px;
+    max-width: 1000px;
+    margin: auto;
+    background: white;
+    min-height: 80vh;
+}/* Purani settings hatane ke liye */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif; /* Modern font */
+}
+
+body {
+    background-color: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* 1. Header aur Navigation */
+header {
+    background: #2c3e50; /* Professional Dark Blue */
+    color: white;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+nav {
+    background: #34495e;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #3498db; /* Hover karne par blue color */
+}
+
+/* 2. Main Content Area */
+.container {
+    max-width: 1000px;
+    margin: 20px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* 3. Button Design */
+.btn {
+    display: inline-block;
+    background: #27ae60;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background: #219150;
+}
