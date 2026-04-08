@@ -1,63 +1,36 @@
-/* Poori website ka look and feel */
-body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    margin: 0;
-    background: #f4f4f9; /* Halka grey/white color jo aankhon ko sukoon de */
-    color: #333;
-}
+/* ================= GLOBAL SETTINGS (Puri Website) ================= */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
 
-/* Nav Bar jo har page par rahega */
-nav {
-    background: #2c3e50; /* Dark professional blue */
-    padding: 15px;
-    text-align: center;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 0 15px;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: #3498db; /* Blue color jab mouse upar jaye */
-}
-
-/* Har page ka main content area */
-.container {
-    padding: 20px;
-    max-width: 1000px;
-    margin: auto;
-    background: white;
-    min-height: 80vh;
-}/* Purani settings hatane ke liye */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Poppins', sans-serif; /* Modern font */
+    font-family: 'Poppins', sans-serif;
 }
 
 body {
-    background-color: #f0f2f5;
-    color: #333;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    background-attachment: fixed;
+    color: #fff;
     line-height: 1.6;
+    padding: 20px;
 }
 
-/* 1. Header aur Navigation */
+
+/* ================= HEADER & NAVIGATION (Sab Pages) ================= */
 header {
-    background: #2c3e50; /* Professional Dark Blue */
+    background: #2c3e50;
     color: white;
     padding: 1rem 0;
     text-align: center;
 }
 
 nav {
-    background: #34495e;
-    display: flex;
-    justify-content: center;
-    padding: 10px;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 30px;
     position: sticky;
     top: 0;
 }
@@ -65,35 +38,66 @@ nav {
 nav a {
     color: white;
     text-decoration: none;
-    margin: 0 20px;
-    font-weight: 500;
+    margin: 0 15px;
+    font-weight: 600;
 }
 
 nav a:hover {
-    color: #3498db; /* Hover karne par blue color */
+    color: #00d2ff;
 }
 
-/* 2. Main Content Area */
+
+/* ================= HOME / ABOUT PAGE ================= */
 .container {
-    max-width: 1000px;
-    margin: 20px auto;
-    background: white;
+    max-width: 900px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
     padding: 30px;
-    border-radius: 10px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
 }
 
-/* 3. Button Design */
+
+/* ================= REGISTRATION PAGE ================= */
 .btn {
-    display: inline-block;
-    background: #27ae60;
-    color: white;
-    padding: 10px 25px;
-    border-radius: 5px;
+    background: #00d2ff;
+    color: #1e3c72;
+    padding: 10px 20px;
     text-decoration: none;
-    margin-top: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
 }
 
 .btn:hover {
-    background: #219150;
+    background: #00aacc;
+}
+
+
+/* ================= MEMBERSHIP / PLAN TABLE ================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th {
+    background: #00d2ff;
+    color: #1e3c72;
+    padding: 15px;
+    text-align: left;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
+/* ================= FOOTER (Optional Future Use) ================= */
+footer {
+    text-align: center;
+    margin-top: 20px;
+    color: #ccc;
 }
