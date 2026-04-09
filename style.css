@@ -590,3 +590,93 @@ footer {
     .heading { font-size: 2rem; }
     .full-width { grid-template-columns: 1fr !important; }
 }
+/* --- Membership Page Specific Styles --- */
+
+/* Pricing Card Layout */
+.facility-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    align-items: center; /* Ensures the middle card looks bigger if scaled */
+    padding-top: 20px;
+}
+
+/* Card Styling */
+.facility-card {
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 40px 30px;
+    text-align: center;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 1px solid rgba(0,0,0,0.05);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+}
+
+.facility-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+/* Plan Titles & Pricing */
+.facility-info h3 {
+    font-size: 1.6rem;
+    color: #1e293b;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.facility-info p {
+    font-family: 'Poppins', sans-serif;
+    color: #1e7c76;
+}
+
+/* Feature List Styling */
+.facility-info ul {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0;
+}
+
+.facility-info ul li {
+    font-size: 0.95rem;
+    color: #475569;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Gold Plan Highlight (The Best Value Card) */
+.facility-card[style*="border: 3px solid #14e459"] {
+    box-shadow: 0 15px 40px rgba(20, 228, 89, 0.15);
+}
+
+/* Badge for Best Value */
+.facility-card div[style*="position: absolute"] {
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 10px rgba(20, 228, 89, 0.2);
+}
+
+/* Plan Selection Buttons */
+.facility-info .btn-main {
+    width: 100%;
+    display: block;
+    padding: 14px;
+    border-radius: 12px;
+    font-size: 1rem;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* --- Responsive Fixes --- */
+@media (max-width: 992px) {
+    .facility-card[style*="transform: scale(1.05)"] {
+        transform: scale(1) !important; /* Mobile par scale hatana behtar hai */
+        margin: 20px 0;
+    }
+    
+    .facility-grid {
+        gap: 20px;
+    }
+}
