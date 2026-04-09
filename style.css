@@ -10,18 +10,17 @@
 }
 
 body {
-    background-color: #f4f7f6; /* Default Light Background */
+    background-color: #29926f; /* Default Light Background */
     color: #333;
     line-height: 1.6;
 }
 
-/* Agar aapko dark gradient theme chahiye toh ye class body pe laga sakte hain:
+/* Agar aapko dark gradient theme chahiye toh ye class body pe laga sakte hain:*/
 .dark-theme {
     background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
     background-attachment: fixed;
     color: #fff;
 }
-*/
 
 /* ================= HEADER & NAVBAR ================= */
 .navbar {
