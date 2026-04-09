@@ -1,51 +1,88 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Membership - Gurukul Library</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membership Plans | Gurukul Digital Library</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 </head>
 <body>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="About us.html">About Us</a>
-    <a href="Facilities.html">Facilities</a>
-    <a href="Membership.html">Membership</a>
-    <a href="Registration.html">Registration</a>
-</nav>
+    <nav class="navbar">
+        <div class="logo">Gurukul <span>Library</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About us.html">About Us</a></li>
+            <li><a href="Facilities.html">Facilities</a></li>
+            <li><a href="Membership.html" class="active">Membership</a></li>
+            <li><a href="Registration.html" class="btn-nav">Admission</a></li>
+        </ul>
+    </nav>
 
-<div class="container">
-    <h1>Membership Plans</h1>
-    <table>
-        <thead>
-            <tr>
-                <th>Plan</th>
-                <th>Duration</th>
-                <th>Fees</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Silver (Student)</td>
-                <td>1 Month</td>
-                <td>₹499</td>
-            </tr>
-            <tr>
-                <td>Gold (BCA Special)</td>
-                <td>6 Months</td>
-                <td>₹2499</td>
-            </tr>
-            <tr>
-                <td>Platinum (Full Year)</td>
-                <td>12 Months</td>
-                <td>₹4500</td>
-            </tr>
-        </tbody>
-    </table>
-    <br>
-    <a href="Registration.html" class="btn">Apply For Membership</a>
-</div>
+    <div class="intro-container">
+        <header style="text-align: center; margin-bottom: 60px;">
+            <h1 class="heading">Choose Your Path to Success</h1>
+            <p class="subtext">Select a membership plan that fits your study schedule and career goals.</p>
+        </header>
+
+        <div class="facility-grid">
+            
+            <div class="facility-card">
+                <div class="facility-info" style="text-align: center;">
+                    
+                    <h3 style="justify-content: center;">Silver Plan</h3>
+                    <p style="font-size: 1.5rem; font-weight: 700; color: #1e7c76; margin: 10px 0;">₹499 <span style="font-size: 14px; color: #666;">/ Month</span></p>
+                    <hr style="margin: 20px 0; opacity: 0.1;">
+                    <ul style="list-style: none; padding: 0; text-align: left; color: #475569;">
+                        <li> 1 Month Validity</li>
+                        <li>AC Reading Room</li>
+                        <li>High-Speed Wi-Fi</li>
+                    </ul>
+                    <br>
+                    <a href="Registration.html" class="btn-main" style="width: 100%;">Select Silver</a>
+                </div>
+            </div>
+
+            <div class="facility-card" style="border: 3px solid #14e459; transform: scale(1.05); position: relative; background: #fff;">
+                <div style="background: #14e459; color: #1e7c76; position: absolute; top: 0; right: 0; padding: 5px 15px; font-size: 12px; font-weight: 700; border-radius: 0 0 0 15px;">BEST VALUE FOR BCA</div>
+                <div class="facility-info" style="text-align: center;">
+                    
+                    <h3 style="justify-content: center;">Gold (BCA Special)</h3>
+                    <p style="font-size: 1.5rem; font-weight: 700; color: #1e7c76; margin: 10px 0;">₹2,499</p>
+                    <hr style="margin: 20px 0; opacity: 0.1;">
+                    <ul style="list-style: none; padding: 0; text-align: left; color: #475569;">
+                        <li> 6 Months Validity</li>
+                        <li> IT Lab Access</li>
+                        <li> Priority Cabin Booking</li>
+                    </ul>
+                    <br>
+                    <a href="Registration.html" class="btn-main" style="width: 100%; background: #1e7c76;">Select Gold</a>
+                </div>
+            </div>
+
+            <div class="facility-card">
+                <div class="facility-info" style="text-align: center;">
+                
+                    <h3 style="justify-content: center;">Platinum Plan</h3>
+                    <p style="font-size: 1.5rem; font-weight: 700; color: #1e7c76; margin: 10px 0;">₹4,500 </p>
+                    <hr style="margin: 20px 0; opacity: 0.1;">
+                    <ul style="list-style: none; padding: 0; text-align: left; color: #475569;">
+                        <li> 12 Months Validity</li>
+                        <li>24/7 Digital Portal</li>
+                        <li> Free Locker Facility</li>
+                    </ul>
+                    <br>
+                    <a href="Registration.html" class="btn-main" style="width: 100%;">Select Platinum</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Gurukul Digital Library. All Rights Reserved.</p>
+    </footer>
 
 </body>
+</html>
