@@ -19,7 +19,7 @@ body {
 .dark-theme {
     background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
     background-attachment: fixed;
-    color: #fff;
+    color: #b41a1a;
 }
 
 /* ================= HEADER & NAVBAR ================= */
@@ -38,7 +38,7 @@ body {
 .logo {
     font-size: 24px;
     font-weight: 700;
-    color: #fff;
+    color: #f7b606;
 }
 
 .logo span {
@@ -59,7 +59,7 @@ body {
 }
 
 .nav-links a {
-    color: #fff;
+    color: #ce0909;
     text-decoration: none;
     font-size: 16px;
     font-weight: 500;
@@ -89,15 +89,15 @@ body {
 }
 
 .subtext {
-    color: #666;
+    color: #240505;
     margin-bottom: 30px;
 }
 
 .btn-primary, .btn-main {
     display: inline-block;
     padding: 12px 30px;
-    background: #1e7c76;
-    color: #fff;
+    background: #9cbbb9;
+    color: #474646;
     text-decoration: none;
     border-radius: 50px;
     font-weight: 600;
@@ -113,16 +113,16 @@ body {
 .btn-secondary {
     display: inline-block;
     padding: 12px 30px;
-    border: 2px solid #fff;
-    color: #fff;
+    border: 2px solid #1687d3;
+    color: #1687d3;
     text-decoration: none;
     border-radius: 5px;
     transition: 0.3s;
 }
 
 .btn-secondary:hover {
-    background: #fff;
-    color: #333;
+    background: #0b30d3;
+    color: #631111;
 }
 
 /* ================= HERO SECTION ================= */
@@ -136,7 +136,7 @@ body {
     align-items: center;
     justify-content: center;
     text-align: center;
-    color: #b91282;
+    color: #b95698;
 }
 
 .hero-content h1 {
